@@ -1,0 +1,30 @@
+config/config_0.1.json
+config/config_0.2.json
+output/
+src/__pycache__/
+docs/PSYN_49_1_MPS.pdf
+docs/merge.txt
+docs/rapport/images/ConvexHull.png
+docs/rapport/images/DBSCAN.png
+docs/rapport/images/DBSCAN_split_1_128.png
+docs/rapport/images/Delaunay.png
+docs/rapport/images/PSYN-Algorigrame.pdf
+docs/rapport/images/alphashape.png
+docs/rapport/images/blur.png
+docs/rapport/images/config.png
+docs/rapport/images/diagramme_classe.png
+docs/rapport/images/fibres_Angles (1).png
+docs/rapport/images/fibres_angle_majoritaires (1).png
+docs/rapport/images/hxtl_p25_pre_regions_all_AlphaShape.png
+docs/rapport/images/hxtl_p25_pre_regions_all_Shapely.png
+docs/rapport/images/mapping_translation.png
+docs/rapport/images/region_168_as.png
+docs/rapport/images/regions_results_0-2.png
+docs/rapport/images/regions_results_0-3.png
+docs/rapport/images/rendu_splits.png
+docs/rapport/images/sample_25_fiber_shape_black.png
+docs/rapport/images/sample_25_shape_real.png
+docs/rapport/images/shapely.jpg
+docs/rapport/images/threshold.png
+docs/rapport/logos/
+docs/these.pdf
